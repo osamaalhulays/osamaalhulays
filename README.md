@@ -1,16 +1,23 @@
-## Hi there 👋
+# Osama Alhulays
 
-<!--
-**osamaalhulays/osamaalhulays** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent researcher in gravitation and cosmology.
 
-Here are some ideas to get you started:
+This profile's public repositories are curated around **Foundry Cosmology** and include only outward-facing, approval-cleared material.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Public Repositories
+
+- [Foundry Cosmology](https://github.com/osamaalhulays/foundry-cosmology)
+- [Keystone I: The First Bearing](https://github.com/osamaalhulays/foundry-keystone-i-the-first-bearing)
+- [Deep Origin: Public Core](https://github.com/osamaalhulays/foundry-deep-origin-public-core)
+- [Firstlight: Public Face](https://github.com/osamaalhulays/foundry-firstlight-public-face)
+- [Keystone II Arabic Bundle](https://github.com/osamaalhulays/foundry-keystone-ii-source-governed-framework-ar)
+
+## Research Identity
+
+- ORCID: https://orcid.org/0009-0008-8806-1030
+- Location: Saudi Arabia
+
+## Public-Facing Rule
+
+Only approved outward bundles belong on the public profile.
+Workshop material, internal packet names, and unfinished lines stay outside the public surface.
