@@ -10,7 +10,7 @@ This public profile is organized around the current outward review surface of
 - current GitHub mirror:
   [Deep Origin Theory](https://github.com/osamaalhulays/deep-origin-theory)
 - current Zenodo record:
-  [`10.5281/zenodo.20618313`](https://doi.org/10.5281/zenodo.20618313)
+  [`10.5281/zenodo.20699818`](https://doi.org/10.5281/zenodo.20699818)
 - stable concept DOI:
   [`10.5281/zenodo.20542921`](https://doi.org/10.5281/zenodo.20542921)
 
